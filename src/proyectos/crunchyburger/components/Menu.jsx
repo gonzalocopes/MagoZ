@@ -142,6 +142,8 @@ export default function Menu({ onAddToCart, isClosed }) {
       ? selectedOptions[item.id] || item.options[0]
       : null;
     const currentPrice = currentOption ? currentOption.price : item.price;
+    // Si la opción tiene foto propia (ej: papas 1/2 Kg vs 1 Kg), se usa esa
+    const currentImg = currentOption?.img || item.img;
 
     return (
       <div key={item.id} className="card mb-3 menu-product-card shadow-sm">
@@ -149,7 +151,7 @@ export default function Menu({ onAddToCart, isClosed }) {
           {/* FOTO */}
           <div className="col-3 text-center">
             <img
-              src={item.img}
+              src={currentImg}
               alt={item.name}
               className="img-fluid rounded-start"
               style={{
@@ -229,13 +231,14 @@ export default function Menu({ onAddToCart, isClosed }) {
                   }`}
                   disabled={isClosed || !isAvailable || mediodiaBlocked}
                   onClick={(e) => {
-                    triggerFlyAnimation(e, item.img);
+                    triggerFlyAnimation(e, currentImg);
                     const productToAdd = currentOption
                       ? {
                           ...item,
                           id: `${item.id}-${currentOption.size}`,
                           name: `${item.name} (${currentOption.size})`,
                           price: currentOption.price,
+                          img: currentImg,
                           selectedSize: currentOption.size,
                         }
                       : item;
