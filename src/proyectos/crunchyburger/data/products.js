@@ -49,8 +49,8 @@ export const promos = [
     id: "promo-martes",
     name: "Martes: BIG CRUNCHY",
     category: "Promos",
-    description: "Solo Martes. Precio regular $18.000.",
-    price: 14990,
+    description: "Solo Martes. Precio regular $19.000.",
+    price: 15990,
     img: "/images/burgas/promo-big-crunchy.png",
     allowedDays: [2], // Martes
   },
@@ -58,8 +58,8 @@ export const promos = [
     id: "promo-miercoles",
     name: "Miércoles: BBQ Crunchy",
     category: "Promos",
-    description: "Solo Miércoles. Precio regular $18.000.",
-    price: 14990,
+    description: "Solo Miércoles. Precio regular $19.000.",
+    price: 15990,
     img: "/images/burgas/bbq-crunchy.png", // ID: bbq-crunchy
     allowedDays: [3], // Miércoles
   },
@@ -67,8 +67,8 @@ export const promos = [
     id: "promo-jueves",
     name: "Jueves: Chicken Crunchy",
     category: "Promos",
-    description: "Solo Jueves. Precio regular $15.000.",
-    price: 11990,
+    description: "Solo Jueves. Precio regular $16.000.",
+    price: 12990,
     img: "/images/burgas/chicken-crunchy.png", // ID: chicken-crunchy
     allowedDays: [4], // Jueves
   },
@@ -76,8 +76,8 @@ export const promos = [
     id: "promo-viernes",
     name: "Viernes: Mega Provo",
     category: "Promos",
-    description: "Solo Viernes. Precio regular $18.000.",
-    price: 14990,
+    description: "Solo Viernes. Precio regular $19.000.",
+    price: 15990,
     img: "/images/burgas/mega-provo.png", // ID: mega-provo
     allowedDays: [5], // Viernes
   },
@@ -85,8 +85,8 @@ export const promos = [
     id: "promo-sabado",
     name: "Sábado: Clásica Argenta",
     category: "Promos",
-    description: "Solo Sábado. Precio regular $18.000.",
-    price: 14990,
+    description: "Solo Sábado. Precio regular $19.000.",
+    price: 15990,
     img: "/images/burgas/clasica-argenta.png", // ID: clasica-argenta
     allowedDays: [6], // Sábado
   },
@@ -94,9 +94,9 @@ export const promos = [
     id: "promo-domingo",
     name: "Domingo: Cheese Bacon",
     category: "Promos",
-    description: "Solo Domingo. Precio regular $13.000.",
-    price: 9990,
-    img: "/images/burgas/bacon.jpg", // ID: cheese-bacon-simple
+    description: "Solo Domingo. Precio regular $14.000.",
+    price: 10990,
+    img: "/images/burgas/cheese-bacon-domingo.jpeg",
     allowedDays: [0], // Domingo
   },
 ];
