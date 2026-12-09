@@ -627,14 +627,7 @@ export const bebidas = [
     price: 9000,
     img: "/images/bebidas/sprite_15_crunchy.png",
   },
-  {
-    id: "vaso-litro-gaseosa",
-    name: "Vaso de Litro Económico de Gaseosa",
-    category: "Bebidas",
-    description: "Coca cola / Sprite / Tónica.",
-    price: 5000,
-    img: "/images/bebidas/vaso_litro_gaseosa.png",
-  },
+  // ❌ "Vaso de Litro Económico de Gaseosa" (id: vaso-litro-gaseosa, $5000) eliminado a pedido del cliente (09/12/2026).
 ];
 
 export const postres = [
