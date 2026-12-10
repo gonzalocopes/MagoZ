@@ -20,6 +20,7 @@ export default function UpsellModal({
       let cleanDesc = lastProduct.description
         .replace(/Incluye papas fritas\.?/i, "")
         .replace(/Incluye Papas c\/ Cheddar y Bacon \+ Coca 355ml\.?/i, "")
+        .replace(/Incluye papas y gaseosa\.?/i, "") // Combos Crunchy: no son ingredientes quitables
         .replace(/\.$/, ""); // sacar punto final
 
       // 2. Separamos por comas

@@ -304,6 +304,35 @@ export const papas = [
   },
 ];
 
+// 🍔🍟🥤 Combos Crunchy (agregado 10/12/2026 a pedido del cliente)
+// Todos incluyen papas y gaseosa. Imágenes provisorias en /public/images/burgas/
+export const combosCrunchy = [
+  {
+    id: "combo-clasica-simple",
+    name: "Combo Clásica Simple",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/comboclasico.jpeg",
+  },
+  {
+    id: "combo-cuarto-crunchy-nuevo",
+    name: "Combo Cuarto Crunchy",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/combocuarto.jpeg",
+  },
+  {
+    id: "combo-bacon-simple",
+    name: "Combo Bacon Simple",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/combobacon.jpeg",
+  },
+];
+
 export const combos = [
   {
     id: "mega-balde-clasico",

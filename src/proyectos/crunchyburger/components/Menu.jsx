@@ -1,6 +1,6 @@
 // src/components/Menu.jsx
 import { useState, useRef } from "react";
-import { promos, hamburguesas, papas, combos, extrasMenu, bebidas, postres, promosMedianodia } from "../data/products";
+import { promos, hamburguesas, papas, combosCrunchy, combos, extrasMenu, bebidas, postres, promosMedianodia } from "../data/products";
 
 export default function Menu({ onAddToCart, isClosed }) {
   // Filtrar promos según el día actual
@@ -28,6 +28,7 @@ export default function Menu({ onAddToCart, isClosed }) {
   const categories = [
     { id: "hamburguesas", label: "Hamburguesas 🍔", products: hamburguesas },
     { id: "papas", label: "Papas y Acompañamientos 🍟", products: papas },
+    { id: "combos-crunchy", label: "Combos Crunchy 🍔🍟🥤", products: combosCrunchy },
     { id: "combos", label: "Combos y Baldes 🍔🥤", products: combos },
     { id: "extras", label: "Extras 🧀", products: extrasMenu },
     { id: "promos", label: "Promos 🔥", products: promos },
