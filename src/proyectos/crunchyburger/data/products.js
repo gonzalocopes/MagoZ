@@ -223,6 +223,31 @@ export const hamburguesas = [
     price: 16000,
     img: "/images/burgas/chicken-crunchy.png",
   },
+  // 🆕 Nuevas hamburguesas (agregadas 12/12/2026 a pedido del cliente)
+  {
+    id: "mega-napoli",
+    name: "Mega Napoli",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Mozzarella, Salsa de tomate, Salsa de albahaca. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/meganapoli.jpeg",
+  },
+  {
+    id: "ruka-deluxe",
+    name: "Ruka Deluxe",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Queso Tybo, Tomates confitados, Salsa ali oli, Rúcula. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/rukadeluxe.jpeg",
+  },
+  {
+    id: "grand-bacon",
+    name: "Grand Bacon",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Cheddar, Mermelada de bacon, Pepino, Salsa ligeramente picante. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/grandbacon.jpeg",
+  },
 ];
 
 export const papas = [
