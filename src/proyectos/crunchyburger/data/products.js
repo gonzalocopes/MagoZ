@@ -223,6 +223,31 @@ export const hamburguesas = [
     price: 16000,
     img: "/images/burgas/chicken-crunchy.png",
   },
+  // 🆕 Nuevas hamburguesas (agregadas 12/12/2026 a pedido del cliente)
+  {
+    id: "mega-napoli",
+    name: "Mega Napoli",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Mozzarella, Salsa de tomate, Salsa de albahaca. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/meganapoli.jpeg",
+  },
+  {
+    id: "ruka-deluxe",
+    name: "Ruka Deluxe",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Queso Tybo, Tomates confitados, Salsa ali oli, Rúcula. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/rukadeluxe.jpeg",
+  },
+  {
+    id: "grand-bacon",
+    name: "Grand Bacon",
+    category: "Hamburguesas",
+    description: "Doble medallón de carne, Cheddar, Mermelada de bacon, Pepino, Salsa ligeramente picante. Incluye papas fritas.",
+    price: 19990,
+    img: "/images/burgas/grandbacon.jpeg",
+  },
 ];
 
 export const papas = [
@@ -301,6 +326,35 @@ export const papas = [
       { size: "1/2 Kg", price: 15000 },
       { size: "1 Kg", price: 20000 },
     ],
+  },
+];
+
+// 🍔🍟🥤 Combos Crunchy (agregado 10/12/2026 a pedido del cliente)
+// Todos incluyen papas y gaseosa. Imágenes provisorias en /public/images/burgas/
+export const combosCrunchy = [
+  {
+    id: "combo-clasica-simple",
+    name: "Combo Clásica Simple",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/comboclasico.jpeg",
+  },
+  {
+    id: "combo-cuarto-crunchy-nuevo",
+    name: "Combo Cuarto Crunchy",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/combocuarto.jpeg",
+  },
+  {
+    id: "combo-bacon-simple",
+    name: "Combo Bacon Simple",
+    category: "Combos",
+    description: "Incluye papas y gaseosa.",
+    price: 11990,
+    img: "/images/burgas/combobacon.jpeg",
   },
 ];
 
@@ -627,14 +681,7 @@ export const bebidas = [
     price: 9000,
     img: "/images/bebidas/sprite_15_crunchy.png",
   },
-  {
-    id: "vaso-litro-gaseosa",
-    name: "Vaso de Litro Económico de Gaseosa",
-    category: "Bebidas",
-    description: "Coca cola / Sprite / Tónica.",
-    price: 5000,
-    img: "/images/bebidas/vaso_litro_gaseosa.png",
-  },
+  // ❌ "Vaso de Litro Económico de Gaseosa" (id: vaso-litro-gaseosa, $5000) eliminado a pedido del cliente (09/12/2026).
 ];
 
 export const postres = [
