@@ -22,7 +22,7 @@ export const clientConfig = {
       },
       {
         titulo: "Horarios",
-        subtitulo: `Martes a Sábados: 11:00hs a 02:00hs\nDomingo: 18:00hs a 02:00hs`,
+        subtitulo: `Martes a Sábados: 10:00hs a 01:00hs\nDomingo y Lunes: 17:00hs a 01:00hs`,
 
       },
       {
