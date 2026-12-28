@@ -33,7 +33,7 @@ export const promos = [
     category: "Promos",
     description: "4 Cheese burgers, 1Kg de papas y 1L de cerveza (se puede reemplazar por una gaseosa).",
     price: 39990,
-    img: "/images/burgas/producto-estrella.png", // ID: producto-estrella
+    img: "/images/burgas/productoestrella.jpeg", // ID: producto-estrella
   },
   {
     id: "combo-cuarto-crunchy",
